@@ -26,7 +26,7 @@ preferred-citation:
     - family-names: Roy Chowdhury
       given-names: Suvagata
     - family-names: "Tábara"
-      given-names: "Luis Carlos"
+      given-names: "Luis-Carlos"
     - family-names: Frison
       given-names: Michele
     - family-names: Petridi
@@ -39,6 +39,10 @@ preferred-citation:
       given-names: Hansong
     - family-names: van den Ameele
       given-names: Jelle
-  doi: "10.1101/2025.01.24.634671"
-  journal: "bioRxiv"
-  year: 2025
+  doi: "10.1016/j.devcel.2026.03.011"
+  journal: "Developmental Cell"
+  year: 2026
+  volume: 61
+  issue: 5
+  start: 1146
+  end: "1161.e8"

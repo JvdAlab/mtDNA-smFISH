@@ -26,9 +26,9 @@
     "related_identifiers": [
         {
             "relation": "isSupplementTo",
-            "identifier": "10.1101/2025.01.24.634671",
+            "identifier": "10.1016/j.devcel.2026.03.011",
             "scheme": "doi",
-            "resource_type": "publication-preprint"
+            "resource_type": "publication-article"
         },
         {
             "relation": "isSupplementTo",

@@ -5,7 +5,7 @@
 Code and reproducible analysis for:
 
 > **"Single-molecule mitochondrial DNA imaging reveals heteroplasmy dynamics shaped by developmental bottlenecks and selection in vivo"**
-> [bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2025.01.24.634671v1)
+> Chandrasegaram R, Gottardo S, Dhawanjewar A, et al. *Developmental Cell* **61**(5), 1146–1161.e8 (2026). [https://doi.org/10.1016/j.devcel.2026.03.011](https://doi.org/10.1016/j.devcel.2026.03.011)
 
 ## Analyses
 

@@ -156,5 +156,5 @@ This analysis enables quantification of:
 
 If you use these macros in published work, please cite:
 
-> **"Single-molecule mitochondrial DNA imaging reveals heteroplasmy dynamics shaped by developmental bottlenecks and selection in different organs in vivo"**
-> [bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2025.01.24.634671v1)
+> **"Single-molecule mitochondrial DNA imaging reveals heteroplasmy dynamics shaped by developmental bottlenecks and selection in vivo"**
+> Chandrasegaram R, Gottardo S, Dhawanjewar A, et al. *Developmental Cell* **61**(5), 1146–1161.e8 (2026). [https://doi.org/10.1016/j.devcel.2026.03.011](https://doi.org/10.1016/j.devcel.2026.03.011)
